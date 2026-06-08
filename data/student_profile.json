@@ -1,0 +1,91 @@
+{
+  "name": "Ally Baba",
+  "yearly_goals": [
+    {
+      "id": "affcc4aa-e008-4426-bfd0-5f0fb8f3fa0a",
+      "title": "Complete All Classes",
+      "description": "Pass all courses this academic year",
+      "completed": false,
+      "created_at": "2026-06-08T00:29:09.691852",
+      "due_date": "2026-12-31",
+      "progress": 60
+    },
+    {
+      "id": "3e841305-3221-4759-81e5-1b205ca3a7dd",
+      "title": "Improve GPA to 3.8",
+      "description": "Maintain consistent high grades",
+      "completed": false,
+      "created_at": "2026-06-08T00:29:09.691874",
+      "due_date": "2026-12-31",
+      "progress": 30
+    }
+  ],
+  "monthly_goals": [
+    {
+      "id": "ed03079a-1db5-4d33-a0e0-d1680fde6c2b",
+      "title": "Study for Midterms",
+      "description": "Prepare for all midterm exams",
+      "completed": false,
+      "created_at": "2026-06-08T00:29:09.691892",
+      "due_date": "2026-06-30",
+      "month": "2026-06"
+    }
+  ],
+  "weekly_tasks": [
+    {
+      "id": "d4680b40-f21f-406b-b943-674171982fa1",
+      "title": "Complete Programming Assignment",
+      "description": "Finish CS301 assignment",
+      "completed": false,
+      "created_at": "2026-06-08T00:29:09.691904",
+      "due_date": "2026-06-13",
+      "week": "2026-W24"
+    }
+  ],
+  "daily_tasks": [
+    {
+      "id": "a5ecfc28-7dcc-402e-b8c8-90c9a60461be",
+      "title": "Read Chapter 5",
+      "description": "Biology textbook chapter 5",
+      "completed": true,
+      "created_at": "2026-06-08T00:29:09.691916",
+      "due_date": "2026-06-08",
+      "priority": "high",
+      "date": "2026-06-08"
+    },
+    {
+      "id": "6fecb4f0-426d-4c09-950e-6227047e0b28",
+      "title": "Group Project Meeting",
+      "description": "Discuss project with team",
+      "completed": false,
+      "created_at": "2026-06-08T00:29:09.691927",
+      "due_date": "2026-06-08",
+      "priority": "high",
+      "date": "2026-06-08"
+    }
+  ],
+  "exam_dates": [
+    {
+      "id": "d3906ee4-1a71-4e59-9d9a-737a8369b02f",
+      "title": "Biology Midterm",
+      "description": "Midterm examination",
+      "completed": false,
+      "created_at": "2026-06-08T00:29:09.691938",
+      "due_date": "2026-06-15",
+      "subject": "Biology",
+      "exam_time": "09:00",
+      "location": "Room 101"
+    },
+    {
+      "id": "ee83a01c-176f-436b-8ecf-c4a3c789c883",
+      "title": "Chemistry Final",
+      "description": "Final examination",
+      "completed": false,
+      "created_at": "2026-06-08T00:29:09.691949",
+      "due_date": "2026-12-15",
+      "subject": "Chemistry",
+      "exam_time": "14:00",
+      "location": "Room 205"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+# Schedules-Tracked Requirements
+# Python 3.8+
+
+# Core dependencies (built-in with Python)
+# - tkinter (usually included with Python)
+# - json (standard library)
+# - dataclasses (standard library, Python 3.7+)
+# - uuid (standard library)
+# - datetime (standard library)
+
+# Optional: For future enhancements
+# flask==2.3.0  # For web version
+# flask-cors==4.0.0
+# sqlalchemy==2.0.0  # For advanced database features
